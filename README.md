@@ -145,6 +145,7 @@ Your choice (enter number): 3
 
 Press Enter to continue...
 
+[██████████░░░░░░░░░░░░░░░░░░░░] 33%
 Question 2 of 3
 
 Which method adds an element to the end of an array?
@@ -161,6 +162,7 @@ Your choice (enter number): 2
 
 Press Enter to continue...
 
+[████████████████████░░░░░░░░░░] 67%
 Question 3 of 3
 
 What does '===' check for?
