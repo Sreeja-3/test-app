@@ -57,11 +57,9 @@ This is a small, local CLI application. `index.js` is the entry point: it reads 
 1. Clone the repository and enter its directory:
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Sreeja-3/test-app.git
    cd test-app
    ```
-
-   Replace `<repository-url>` with the clone URL for your repository.
 2. Check the installed versions:
 
    ```bash
