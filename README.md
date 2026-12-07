@@ -90,6 +90,45 @@ node index.js
 
 Choose a category and quiz length by entering the displayed option number. Answer each question by number, press Enter when prompted to continue, and answer `y` or `n` when asked whether to play again.
 
+### Example Quiz Output
+
+The question order is randomized, and terminal colors are omitted here for readability. A typical question and results screen look like this:
+
+```text
+Question 1 of 3
+
+What keyword is used to declare a constant in JavaScript?
+
+  1. var
+  2. let
+  3. const
+  4. define
+
+Your choice (enter number): 3
+
+✓ Correct!
+💡 The 'const' keyword declares a block-scoped constant that cannot be reassigned.
+
+==================================================
+  📊 QUIZ RESULTS
+==================================================
+
+  Category: JavaScript Basics
+  Score: 2/3 (67%)
+
+  👍 Good effort! Keep learning!
+
+==================================================
+
+📝 Review these questions:
+
+1. What does '===' check for?
+   Your answer: Value only
+   Correct: Value and type
+```
+
+The example is illustrative; the actual questions, order, score, and review depend on the selected quiz and your answers.
+
 ## How to Run Tests
 
 Run the configured test command:
