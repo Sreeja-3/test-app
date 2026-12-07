@@ -102,6 +102,95 @@ node index.js
 
 Follow the prompts to select a category and quiz length. Enter the number shown beside an answer choice, and press Enter when prompted to continue. After the results, respond to the replay prompt with `y` or `n`.
 
+### Example Quiz Output
+
+The question order is randomized each time, so your session may differ. The example below shows a JavaScript Basics quiz; terminal colors are omitted for readability. The selected answers happen to be correct, so no incorrect-answer review is shown.
+
+```text
+Choose a category:
+
+  1. JavaScript Basics
+  2. Node.js Fundamentals
+  3. General Programming
+
+Your choice (enter number): 1
+
+How many questions?
+
+  1. All questions
+  2. 3 questions
+  3. 5 questions
+
+Your choice (enter number): 2
+
+Starting quiz...
+Select your answer by entering the number.
+
+Press Enter to continue...
+
+[░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 0%
+Question 1 of 3
+
+What keyword is used to declare a constant in JavaScript?
+
+  1. var
+  2. let
+  3. const
+  4. define
+
+Your choice (enter number): 3
+
+✓ Correct!
+💡 The 'const' keyword declares a block-scoped constant that cannot be reassigned.
+
+Press Enter to continue...
+
+Question 2 of 3
+
+Which method adds an element to the end of an array?
+
+  1. unshift()
+  2. push()
+  3. pop()
+  4. shift()
+
+Your choice (enter number): 2
+
+✓ Correct!
+💡 push() adds elements to the end, while unshift() adds to the beginning.
+
+Press Enter to continue...
+
+Question 3 of 3
+
+What does '===' check for?
+
+  1. Value only
+  2. Type only
+  3. Value and type
+  4. Reference
+
+Your choice (enter number): 3
+
+✓ Correct!
+💡 The strict equality operator (===) checks both value and type without coercion.
+
+══════════════════════════════════════════════════
+  📊 QUIZ RESULTS
+══════════════════════════════════════════════════
+
+  Category: JavaScript Basics
+  Score: 3/3 (100%)
+
+  🏆 Perfect score! Amazing!
+
+══════════════════════════════════════════════════
+
+Would you like to play again? (y/n): n
+
+Thanks for playing! Keep learning! 🚀
+```
+
 ## How to Run Tests
 
 The configured test command is:
